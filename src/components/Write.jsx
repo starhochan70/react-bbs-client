@@ -173,13 +173,7 @@ export default function Write({ isModifyMode, boardId, handleCancel }) {
         </Form.Group>
         <Form.Group className="mb-3" controlId="content">
           <Form.Label>내용</Form.Label>
-          <Form.Control
-            as="textarea"
-            name="content"
-            defaultValue={content.content}
-            rows={3}
-            required
-          />
+          <Form.Control as="textarea" name="content" defaultValue={content.content} rows={3} required />
         </Form.Group>
         <Form.Group controlId="formFile" className="mb-3">
           <Form.Label>이미지 첨부</Form.Label>
@@ -187,11 +181,7 @@ export default function Write({ isModifyMode, boardId, handleCancel }) {
         </Form.Group>
         {content.image_path && (
           <div>
-            <img
-              src={`${API_URL}/${content.image_path}`}
-              alt={content.title}
-              style={{ maxWidth: "200px" }}
-            />
+            <img src={`${content.image_path}`} alt={content.title} style={{ maxWidth: "200px" }} />
             <Form.Check // prettier-ignore
               type="checkbox"
               id={`default-check`}
